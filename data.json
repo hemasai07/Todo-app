@@ -1,0 +1,30 @@
+{
+  "users": [
+    {
+      "username": "Lakshman",
+      "password": "123456"
+    },
+    {
+      "username": "hemasai",
+      "password": "hemu123"
+    }
+  ],
+  "todos": {
+    "Lakshman": {
+      "2026-02-02": [
+        {
+          "id": 1770052592666,
+          "text": "i want to complete the python",
+          "completed": false
+        }
+      ],
+      "2026-02-03": [
+        {
+          "id": 1770052608943,
+          "text": "i want to revise the python",
+          "completed": false
+        }
+      ]
+    }
+  }
+}
